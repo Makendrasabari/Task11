@@ -1,0 +1,28 @@
+.container {
+  padding: 20px;
+  font-family: Arial;
+}
+
+.user-card {
+  padding: 15px;
+  margin: 10px 0;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-card:hover {
+  background-color: #dbeafe;
+  transform: scale(1.02);
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
