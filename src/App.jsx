@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Users from "./pages/Users";
 import UserDetails from "./pages/UserDetails";
+import "./App.css";
 
 function App() {
   return (
